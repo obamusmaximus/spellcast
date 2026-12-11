@@ -1,0 +1,46 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://runes/rune_loadout.gd" id="1_loadout"]
+[ext_resource type="Script" path="res://runes/rune_typing.gd" id="2_typing"]
+[ext_resource type="Script" path="res://runes/conjure_camera.gd" id="3_camera"]
+[ext_resource type="Script" path="res://runes/ray_crux.gd" id="4_ray"]
+[ext_resource type="Script" path="res://runes/aer_flourish.gd" id="5_aer"]
+[ext_resource type="Resource" path="res://tuning/rune_default.tres" id="6_stats"]
+[ext_resource type="PackedScene" path="res://runes/hud/rune_hud.tscn" id="7_hud"]
+[ext_resource type="Script" path="res://runes/vena_crux.gd" id="8_vena"]
+[ext_resource type="Script" path="res://runes/sphaera_sigil.gd" id="9_sphaera"]
+[ext_resource type="Script" path="res://runes/impero_crux.gd" id="10_impero"]
+[ext_resource type="Script" path="res://runes/sigil_wind_up.gd" id="11_wind_up"]
+[ext_resource type="Script" path="res://runes/conjure_time.gd" id="12_time"]
+
+[node name="RuneLoadout" type="Node3D"]
+script = ExtResource("1_loadout")
+stats = ExtResource("6_stats")
+hud_scene = ExtResource("7_hud")
+
+[node name="Typing" type="Node" parent="."]
+script = ExtResource("2_typing")
+
+[node name="ConjureCamera" type="Node" parent="."]
+script = ExtResource("3_camera")
+
+[node name="ConjureTime" type="Node" parent="."]
+script = ExtResource("12_time")
+
+[node name="Ray" type="Node" parent="."]
+script = ExtResource("4_ray")
+
+[node name="Vena" type="Node" parent="."]
+script = ExtResource("8_vena")
+
+[node name="Sphaera" type="Node" parent="."]
+script = ExtResource("9_sphaera")
+
+[node name="Aer" type="Node" parent="."]
+script = ExtResource("5_aer")
+
+[node name="Impero" type="Node" parent="."]
+script = ExtResource("10_impero")
+
+[node name="WindUp" type="Node" parent="."]
+script = ExtResource("11_wind_up")

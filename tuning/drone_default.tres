@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="DroneStats" format=3]
+
+[ext_resource type="Script" path="res://tuning/drone_stats.gd" id="1_stats"]
+
+[resource]
+script = ExtResource("1_stats")
+standoff = 14.799999999999999
+speed = 15.799999999999999
+approach_decel = 20.2
+ring_margins = PackedFloat32Array(3, 7)
+goal_heights = PackedFloat32Array(0, 8, 16, 24)
+repath_interval = 0.39999999999999997
+cooldown = 5.0
+charge_time = 1.49
+aim_delay = 0.25
+damage = 6.0
+warning_radius = 0.06
+max_health = 100.0

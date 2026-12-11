@@ -1,0 +1,77 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://runes/hud/rune_hud.gd" id="1_hud"]
+[ext_resource type="Script" path="res://runes/hud/rune_crosshair.gd" id="2_cross"]
+[ext_resource type="Script" path="res://runes/hud/rune_console_view.gd" id="3_console"]
+[ext_resource type="Script" path="res://runes/hud/spellbook_page.gd" id="4_book"]
+[ext_resource type="Script" path="res://runes/hud/slot_key.gd" id="5_key"]
+[ext_resource type="Script" path="res://runes/hud/aer_gauge.gd" id="6_gauge"]
+[ext_resource type="Script" path="res://runes/hud/captured_list.gd" id="7_captured"]
+
+[node name="RuneHud" type="Node"]
+script = ExtResource("1_hud")
+
+[node name="Center" type="Node" parent="."]
+
+[node name="Crosshair" type="Control" parent="Center"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("2_cross")
+
+[node name="Console" type="Control" parent="Center"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("3_console")
+
+[node name="Spellbook" type="Control" parent="Center"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("4_book")
+
+[node name="AbilityRow" type="Node" parent="."]
+
+[node name="KeyQ" type="Control" parent="AbilityRow"]
+layout_mode = 2
+size_flags_vertical = 4
+mouse_filter = 2
+script = ExtResource("5_key")
+
+[node name="KeyE" type="Control" parent="AbilityRow"]
+layout_mode = 2
+size_flags_vertical = 4
+mouse_filter = 2
+script = ExtResource("5_key")
+
+[node name="KeyR" type="Control" parent="AbilityRow"]
+layout_mode = 2
+size_flags_vertical = 4
+mouse_filter = 2
+script = ExtResource("5_key")
+
+[node name="AerGauge" type="Control" parent="AbilityRow"]
+layout_mode = 2
+size_flags_vertical = 4
+mouse_filter = 2
+script = ExtResource("6_gauge")
+
+[node name="TopLeft" type="Node" parent="."]
+
+[node name="CapturedList" type="Control" parent="TopLeft"]
+layout_mode = 2
+mouse_filter = 2
+script = ExtResource("7_captured")

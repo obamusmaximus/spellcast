@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="ArenaStats" format=3]
+
+[ext_resource type="Script" path="res://tuning/arena_stats.gd" id="1_stats"]
+
+[resource]
+script = ExtResource("1_stats")
+grain_strength = 0.015
+corner_shade = 0.21
+corner_shade_range = 7.199999999999999
+major_width = 0.15
+central_width = 0.29
+notch_width = 0.06
+notch_width_mid = 0.08
+notch_width_long = 0.13
+notch_length = 0.51
+clear_band = 4.8999999999999995
+label_size_mid = 1.01
+label_size_long = 1.49
+glow_hdr_threshold = 0.8999999999999999
